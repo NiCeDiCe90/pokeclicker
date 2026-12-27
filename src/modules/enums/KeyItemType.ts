@@ -17,6 +17,7 @@ enum KeyItemType {
     'Reins_of_unity',
     'Pokerus_virus',
     'Z-Power_Ring',
+    'Seal_case',
 }
 
 export default KeyItemType;

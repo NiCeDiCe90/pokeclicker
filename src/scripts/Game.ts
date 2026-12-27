@@ -22,6 +22,7 @@ class Game implements TmpGameType {
     public pokeballFilters: PokeballFilters;
     public wallet: Wallet;
     public keyItems: KeyItems;
+    public gameCorner: GameCorner;
     public badgeCase: BadgeCase;
     public oakItems: OakItems;
     public oakItemLoadouts: OakItemLoadouts;
@@ -62,6 +63,7 @@ class Game implements TmpGameType {
         this.pokeballFilters = new PokeballFilters();
         this.wallet = new Wallet(this.multiplier);
         this.keyItems = new KeyItems();
+        this.gameCorner = new GameCorner();
         this.badgeCase = new BadgeCase();
         this.oakItems = new OakItems([20, 50, 100], this.multiplier);
         this.oakItemLoadouts = new OakItemLoadouts();

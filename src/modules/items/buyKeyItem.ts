@@ -38,6 +38,6 @@ export default class BuyKeyItem extends Item {
     }
 
     get description() {
-        return App.game.keyItems.itemList[this.item].description;
+        return App.game.keyItems.itemList.find(k => k.id === this.item).description;
     }
 }

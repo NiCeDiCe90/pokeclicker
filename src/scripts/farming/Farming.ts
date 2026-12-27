@@ -1179,6 +1179,7 @@ class Farming implements Feature {
         const wanderer = plot.wanderer;
         const catchChance = GameConstants.clipNumber(
             wanderer.catchRate
+                + App.game.gameCorner.catchBonus(pokemonMap[wanderer.name].id)
                 + App.game.pokeballs.getCatchBonus(wanderer.pokeball(), { pokemon: wanderer.name, encounterType: EncounterType.wanderer })
                 + App.game.oakItems.calculateBonus(OakItemType.Magic_Ball)
                 + (plot.mulch === MulchType.Gooey_Mulch ? GameConstants.GOOEY_MULCH_CATCH_BONUS : 0),

@@ -28,6 +28,9 @@
         <li>
             <a class="dropdown-item" href="#showItemsModal" data-toggle="modal">Items</a>
         </li>
+        <li data-bind="visible: App.game.gameCorner.canAccess()">
+            <a class="dropdown-item" href="#gameCornerModal" data-toggle="modal">Game Corner</a>
+        </li>
         <li data-bind="attr: {  title: App.game.gems.canAccess() ? '' : 'Progress further to unlock...'}">
             <a class="dropdown-item" href="#" data-bind="click:function(){App.game.gems.openGemModal()},
             attr: {class: App.game.gems.canAccess() ? 'dropdown-item' : 'dropdown-item disabled all-pointers'}">Gems</a>

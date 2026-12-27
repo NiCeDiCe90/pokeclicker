@@ -90,6 +90,12 @@
                       data-bind="text: PokemonFactory.catchRateHelper(pokemonMap[$data].catchRate, true) + '%'">-</code>
                   </td>
                 </tr>
+                <!-- ko if: App.game.gameCorner.catchBonus($data) -->
+                <tr>
+                  <td class="text-left">Sticker bonus</td>
+                  <td class="text-left tight"><code>+5%</code></td>
+                </tr>
+                <!-- /ko -->
                 <tr>
                   <td class="text-left">Hatch Steps</td>
                   <td class="text-left tight"><code

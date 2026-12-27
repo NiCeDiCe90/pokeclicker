@@ -78,6 +78,7 @@ export default class KeyItems implements Feature {
                 // Using a Z-Crystal boosts the power of all your Pokémon of a shared type for a short while, after which some time is needed to recharge.'
                 'A gift from Melemele\'s kahuna that enables the use of Z-Crystals. What they do is still under development.',
                 undefined, undefined, undefined, 'Z-Power Ring'),*/
+            new KeyItem(KeyItemType.Seal_case, 'Holds your Pokémon stickers. Open the Game Corner in Goldenrod City or the Start Menu to solve nonograms.', undefined, undefined, undefined, 'Seal Case'),
         ];
     }
 

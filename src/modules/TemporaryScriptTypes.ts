@@ -20,6 +20,7 @@ import type Translate from './translation/Translation';
 import type Achievement from './achievements/Achievement';
 import type { AchievementSortOptions } from './achievements/AchievementSortOptions';
 import type AchievementCategory from './achievements/AchievementCategory';
+import type GameCorner from './gameCorner/GameCorner';
 import type KeyItems from './keyItems/KeyItems';
 import type PokeballFilters from './pokeballs/PokeballFilters';
 import type { Underground } from './underground/Underground';
@@ -114,6 +115,7 @@ export type TmpGameType = {
     pokeballFilters: PokeballFilters;
     wallet: Wallet;
     keyItems: KeyItems;
+    gameCorner: GameCorner;
     badgeCase: BadgeCase;
     oakItems: OakItems;
     oakItemLoadouts: OakItemLoadouts;

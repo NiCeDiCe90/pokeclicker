@@ -72,6 +72,26 @@ class DockTownContent extends TownContent {
     }
 }
 
+class GameCornerTownContent extends TownContent {
+    public cssClass() {
+        return 'btn btn-info';
+    }
+
+    public onclick() {
+        $('#gameCornerModal').modal('show');
+    }
+
+    public text() {
+        return 'Game Corner';
+    }
+
+    constructor() {
+        const hint = 'Buy the Seal Case at the Goldenrod Department Store to play.';
+        super([new CustomRequirement(ko.pureComputed(() => App.game.gameCorner.canAccess()), true, hint)]);
+        this.tooltip = 'Solve nonograms and collect Pokémon stickers with the Seal Case from the Department Store.';
+    }
+}
+
 class BattleFrontierTownContent extends TownContent {
     public cssClass() {
         return 'btn btn-primary';

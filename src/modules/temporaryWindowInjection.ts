@@ -166,6 +166,7 @@ import VeteranUnlockRequirement from './requirements/VeteranUnlockRequirement';
 import { SortModules, SortSaves } from './Sortable';
 import KeyItemController from './keyItems/KeyItemController';
 import KeyItem from './keyItems/KeyItem';
+import GameCorner from './gameCorner/GameCorner';
 import KeyItems from './keyItems/KeyItems';
 import Achievement from './achievements/Achievement';
 import SecretAchievement from './achievements/SecretAchievement';
@@ -420,6 +421,7 @@ Object.assign(<any>window, {
     KeyItemController,
     KeyItem,
     KeyItems,
+    GameCorner,
     Achievement,
     SecretAchievement,
     Gems,

@@ -1,6 +1,7 @@
 /// <reference path="./koBindingHandlers.d.ts" />
 
 import Sortable from 'sortablejs';
+import bindStickerGrid from './gameCorner/StickerGrid';
 import Settings from './settings/Settings';
 
 const contentEditableHandler = {
@@ -233,6 +234,7 @@ Object.assign(ko.bindingHandlers, {
     contentEditable: contentEditableHandler,
     playerSpriteMove: playerSpriteMoveHandler,
     sortable: sortableHandler,
+    stickerGrid: { init: bindStickerGrid },
     resizable: resizableHandler,
     tooltip: tooltipHandler,
 });

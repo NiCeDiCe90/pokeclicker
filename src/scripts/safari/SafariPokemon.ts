@@ -72,7 +72,7 @@ class SafariPokemon implements PokemonInterface {
             catchF *= 1.5 + this.levelModifier;
         }
 
-        return Math.min(100, catchF);
+        return Math.min(100, catchF + App.game.gameCorner.catchBonus(this.id));
     }
 
     public get escapeFactor(): number {
