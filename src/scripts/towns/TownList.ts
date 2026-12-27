@@ -1559,6 +1559,7 @@ const GoldenrodDepartmentStoreShop = new Shop([
     ItemList.Pokeball,
     ItemList.Greatball,
     ItemList.Ultraball,
+    ItemList.Seal_case,
     ItemList.xAttack,
     ItemList.xClick,
     ItemList.Lucky_egg,
@@ -1567,7 +1568,6 @@ const GoldenrodDepartmentStoreShop = new Shop([
     ItemList.Lucky_incense,
     ItemList.SmallRestore,
     ItemList.MediumRestore,
-    ItemList.Seal_case,
 ], 'Department Store');
 const EcruteakCityShop = new Shop([
     ItemList.Pokeball,
